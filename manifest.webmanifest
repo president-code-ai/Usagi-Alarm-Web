@@ -1,0 +1,15 @@
+{
+  "name": "うさぎの目覚まし時計",
+  "short_name": "うさぎの時計",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "lang": "ja",
+  "background_color": "#fff3d7",
+  "theme_color": "#c2e9f5",
+  "icons": [
+    {"src": "./icon-192.png", "type": "image/png", "sizes": "192x192"},
+    {"src": "./icon-512.png", "type": "image/png", "sizes": "512x512"}
+  ]
+}
